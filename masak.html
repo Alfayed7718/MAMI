@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MAMI | Pilih alat dan bahan</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MAMI beranda">MAMI</a>
+    <nav><a class="nav-link" href="index.html">Beranda</a><a class="nav-link active" href="masak.html">Mulai masak</a><a class="nav-link" href="dashboard.html">Dapur saya <span class="saved-count" data-saved-count>0</span></a></nav>
+  </header>
+  <main class="page" id="picker-page">
+    <section class="page-heading"><p class="eyebrow">Masak dari isi dapurmu</p><h1>Masak apa hari ini?</h1><p>Pilih alat dan bahan yang tersedia. Kami carikan resep yang sesuai.</p></section>
+    <div class="steps" aria-label="Langkah"><span class="current">1. Alat</span><span>2. Bahan</span><span>3. Menu</span></div>
+    <section class="panel" id="tool-panel">
+      <div class="section-heading"><div><h2>Alat masak</h2><p>Pilih semua alat yang ada di rumah.</p></div><span class="selection-count" id="tool-count">0 dipilih</span></div>
+      <div class="kitchen-scene" id="kitchen-scene" aria-label="Pilih alat pada gambar dapur">
+        <div class="scene-art" id="scene-art" aria-hidden="true"></div>
+        <div class="scene-hotspots" id="scene-hotspots"></div>
+      </div>
+      <p class="scene-help">Ketuk nama atau gambar alat untuk memilihnya.</p>
+      <div class="form-footer"><p>Garam, merica, dan air dianggap selalu tersedia.</p><button class="button button-red" id="continue-to-ingredients" disabled>Lanjut pilih bahan</button></div>
+    </section>
+    <section class="panel hidden" id="ingredients-panel">
+      <div class="section-heading"><div><p class="eyebrow">Langkah 2</p><h2>Bahan yang tersedia</h2><p>Pilih bahan yang ada di rumah, seperti cabai, daging, telur, atau sayuran.</p></div><span class="selection-count" id="ingredient-count">0 dipilih</span></div>
+      <div id="ingredient-groups"></div>
+      <div class="form-footer"><button class="button button-light" id="back-to-tools">Kembali ke alat</button><button class="button button-red" id="show-menu" disabled>Lihat menu yang cocok</button></div>
+    </section>
+    <section class="panel hidden" id="menu-panel">
+      <div class="section-heading"><div><p class="eyebrow">Langkah 3</p><h2>Pilih hidangan</h2><p>Menu di bawah cocok dengan alat dan bahan pilihanmu.</p></div><button class="button button-light" id="edit-ingredients">Ubah pilihan</button></div>
+      <div class="choice-row"><button class="choice-card" data-kind="berat"><strong>Makanan berat</strong><span>Nasi, lauk, dan hidangan utama.</span></button><button class="choice-card" data-kind="camilan"><strong>Camilan</strong><span>Ide praktis untuk teman santai.</span></button></div>
+      <div class="meal-filter hidden" id="meal-filter"><button class="filter-button active" data-meal="sarapan">Sarapan</button><button class="filter-button" data-meal="siang">Makan siang</button><button class="filter-button" data-meal="malam">Makan malam</button></div>
+      <div class="results-heading"><div><h2 id="results-title">Menu yang cocok</h2><p id="results-description">Pilih makanan berat atau camilan.</p></div></div>
+      <div class="recipe-grid" id="recipe-results"></div>
+    </section>
+    <div class="recipe-dialog hidden" id="recipe-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title"><div class="dialog-card"><button class="dialog-close" id="close-dialog" aria-label="Tutup">Tutup</button><div id="dialog-content"></div></div></div>
+  </main>
+  <div class="toast hidden" id="toast" role="status"></div>
+</body>
+</html>

@@ -1,11 +1,43 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9ef">
+  <title>MAMI | Masak dari isi dapurmu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MAMI beranda">MAMI</a>
+    <nav aria-label="Navigasi utama">
+      <a class="nav-link active" href="index.html">Beranda</a>
+      <a class="nav-link" href="masak.html">Mulai masak</a>
+      <a class="nav-link" href="dashboard.html">Dapur saya <span class="saved-count" data-saved-count>0</span></a>
+    </nav>
+  </header>
+  <main class="home-page" id="home-page">
+    <section class="welcome-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Teman masak sehari-hari</p>
+        <h1>Isi dapurmu.<br><span>Jadi ide masakan.</span></h1>
+        <p class="hero-description">MAMI membantu menemukan menu Nusantara dan mancanegara dari alat serta bahan yang sudah kamu punya di rumah.</p>
+        <div class="hero-actions"><a class="button button-yellow" href="masak.html">Mulai Masak</a><a class="hero-text-link" href="#cari-resep">Cari resep</a></div>
+        <p class="hero-footnote">Pilih alat dan bahanmu. Resep yang cocok langsung muncul.</p>
+      </div>
+    </section>
+    <section class="search-section" id="cari-resep">
+      <div class="section-intro"><div><p class="eyebrow">Butuh inspirasi?</p><h2>Cari menu dan resepnya</h2><p>Ketik nama makanan atau bahan, seperti ayam, telur, atau cabai.</p></div></div>
+      <label class="search-box" for="recipe-search"><span class="search-symbol" aria-hidden="true"></span><input id="recipe-search" type="search" placeholder="Contoh: nasi goreng, telur, pisang..." autocomplete="off"><span class="search-hint">Cari</span></label>
+      <div class="search-result-heading"><h3 id="home-results-title">Ide untuk dicoba</h3><p id="home-results-count"></p></div>
+      <div class="recipe-grid" id="home-recipes"></div>
+    </section>
+    <section class="how-section"><div class="section-intro"><p class="eyebrow">Simpel dari awal sampai siap makan</p><h2>Tiga langkah, lalu mulai masak</h2></div><div class="how-grid"><article class="how-card"><span class="how-number">01</span><h3>Pilih alat</h3><p>Ketuk alat yang tersedia di dapurmu pada ilustrasi.</p></article><article class="how-card"><span class="how-number">02</span><h3>Pilih bahan</h3><p>Tandai bahan yang ada, mulai dari cabai sampai daging.</p></article><article class="how-card"><span class="how-number">03</span><h3>Ikuti resep</h3><p>Pilih lauk atau camilan dan lihat langkah memasaknya.</p></article></div></section>
+    <!-- <section class="closing-banner"><div><p class="eyebrow">Tidak perlu belanja dulu</p><h2>Mulai dari yang ada di rumah.</h2></div><a class="button button-red" href="masak.html">Mulai Masak</a></section> -->
+    <footer class="site-footer"><a class="brand" href="index.html">MAMI</a><p>Masak sederhana, dari bahan yang tersedia.</p><a href="https://www.instagram.com/dody_al_fayed0830/"><p>@dodyalfayed</p></a></a><a href="dashboard.html">Lihat resep tersimpan</a></footer>
+    <div class="recipe-dialog hidden" id="recipe-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title"><div class="dialog-card"><button class="dialog-close" id="close-dialog" aria-label="Tutup">Tutup</button><div id="dialog-content"></div></div></div>
+  </main>
+  <div class="toast hidden" id="toast" role="status"></div>
 </body>
 </html>
