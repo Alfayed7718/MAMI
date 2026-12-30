@@ -53,7 +53,7 @@
             <div class="d-flex align-items-center gap-1">
                <!-- FIX 1: Search button -->
                <button type="button" class="nav-link nav-cta wishlist-nav" id="wishlistBtn"><i
-                     class="fas fa-heart me-1"></i>Wishlist <span class="wishlist-count"
+                     class="fas fa-heart me-1"></i>Buku Resep <span class="wishlist-count"
                      id="wishlistCount">0</span></button>
             </div>
          </div>
@@ -83,14 +83,14 @@
                <div class="hstats d-flex gap-3 flex-wrap mt-4">
                   <div class="hstat"><span class="snum">8<em>+</em></span><small>Alat dapur</small></div>
                   <div class="sdiv"></div>
-                  <div class="hstat"><span class="snum">8<em>+</em></span><small>Ide resep</small></div>
+                  <div class="hstat"><span class="snum">29</span><small>Ide resep</small></div>
                   <div class="sdiv"></div>
                   <div class="sdiv"></div>
                </div>
             </div>
             <div class="col-lg-6">
                <div style="position:relative;text-align:center;">
-                  <div class="hcircle"><img src="img/banner-img.jpg" alt="Hidangan rumahan siap disajikan" /></div>
+                  <div class="hcircle"><img src="img/mie.png" alt="Hidangan rumahan siap disajikan" /></div>
                   <div class="fcard fc1">
                      <div class="fcoi r"><i class="fas fa-kitchen-set"></i></div>
                      <div><span class="fcnum">Alatmu</span><span class="fcsm">Pilih yang tersedia</span></div>
@@ -184,7 +184,7 @@
          <div class="row align-items-center g-5">
             <div class="col-lg-5" data-aos="fade-right">
                <div class="astack">
-                  <div class="aexp"><span class="anum">12+</span><small>Years of<br />Excellence</small></div>
+                  <div class="aexp"><span class="anum">29</span><small>Menu</small></div>
                   <div class="amain"><img src="img/about1.jpg" alt="Restaurant" /></div>
                   <div class="asm"><img src="img/about2.jpg" alt="" /></div>
                </div>
@@ -240,7 +240,7 @@
    <div id="wishlistModal" class="fullscreen-modal" aria-hidden="true">
       <div class="fullscreen-head wishlist-head">
          <div><span class="slbl">Resep tersimpan</span>
-            <h2>Wishlist <span id="wishlistHeadingCount">(0)</span></h2>
+            <h2>Buku Resep <span id="wishlistHeadingCount">(0)</span></h2>
          </div><button class="fullscreen-close" type="button" id="closeWishlist" aria-label="Tutup"><i
                class="fas fa-times"></i></button>
       </div>
@@ -260,8 +260,8 @@
             <div class="sline"></div>
          </div>
          <div class="ggrid" data-aos="fade-up">
-            <div class="gitem" data-gi="0" data-recipe="Tahu Goreng Bumbu" data-open-recipe="Tahu Goreng Bumbu"
-               data-gimg="img/menu/1.jpg" data-gtitle="Tahu Goreng Bumbu"
+            <div class="gitem" data-gi="0" data-recipe="Tahu Goreng Krispi" data-open-recipe="Tahu Goreng Krispi"
+               data-gimg="img/menu/1.jpg" data-gtitle="Tahu Goreng Krispi"
                data-gdesc="Pilih bahan utama seperti tahu, tempe, telur atau pisang, lalu temukan resep yang cocok.">
                <img src="img/menu/1.jpg" alt="Tahu goreng" />
                <div class="gover"><span><i class="fas fa-expand-alt"></i> Tahu Goreng Bumbu</span></div>
@@ -272,11 +272,11 @@
                <img src="img/menu/2.jpg" alt="Tempe orek" />
                <div class="gover"><span><i class="fas fa-expand-alt"></i> Tempe Orek Sederhana</span></div>
             </div>
-            <div class="gitem" data-gi="2" data-recipe="Telur Dadar" data-open-recipe="Telur Dadar"
-               data-gimg="img/menu/3.jpg" data-gtitle="Telur Dadar"
+            <div class="gitem" data-gi="2" data-recipe="Telur Dadar Ayam Suwir"
+               data-open-recipe="Telur Dadar Ayam Suwir" data-gimg="img/menu/3.jpg" data-gtitle="Telur Dadar Ayam Suwir"
                data-gdesc="Ide camilan sederhana dari pisang, tepung, telur, dan gula.">
-               <img src="img/menu/3.jpg" alt="Telur dadar" />
-               <div class="gover"><span><i class="fas fa-expand-alt"></i> Telur Dadar</span></div>
+               <img src="img/menu/3.jpg" alt="Telur dadar ayam suwir" />
+               <div class="gover"><span><i class="fas fa-expand-alt"></i> Telur Dadar Ayam Suwir</span></div>
             </div>
             <div class="gitem" data-gi="3" data-recipe="Pisang Goreng" data-open-recipe="Pisang Goreng"
                data-gimg="img/menu/5.jpg" data-gtitle="Pisang Goreng"
@@ -302,11 +302,12 @@
       </div>
       <div class="recipe-detail-layout"><img id="detailImage" src="" alt="">
          <div><span id="detailMeta" class="mcat"></span>
+            <p id="detailWarning" class="recipe-warning detail-warning" hidden></p>
             <h3>Bahan</h3>
-            <p id="detailIngredients"></p>
+            <div id="detailIngredients"></div>
             <h3>Cara membuat</h3>
-            <p id="detailSteps"></p><button type="button" id="detailSave" class="recipe-save"><i
-                  class="far fa-heart"></i> Simpan ke Wishlist</button>
+            <div id="detailSteps"></div><button type="button" id="detailSave" class="recipe-save"><i
+                  class="far fa-heart"></i> Simpan ke Buku Resep</button>
          </div>
       </div>
    </div>
