@@ -128,7 +128,7 @@ var recipes = [
             },
         ],
         time: 30,
-        img: 'img/menu/1.jpg',
+        img: 'img/menu/Tahukres.jfif',
         steps: [
             'Potong tahu menjadi dadu.',
             'Campur tahu dengan semua bahan kecuali minyak. Adonan cenderung cair ya. Diamkan 5 menit, lalu tiriskan.',
@@ -163,7 +163,7 @@ var recipes = [
             'teflon',
         ],
         time: 45,
-        img: 'img/menu/2.jpg',
+        img: 'img/menu/Tempe orek sederhana.jfif',
         steps: [
             'Potong tempe kecil memanjang.',
             'Goreng tempe sampai setengah matang, lalu tiriskan.',
@@ -211,7 +211,7 @@ var recipes = [
             },
         ],
         time: 20,
-        img: 'img/menu/3.jpg',
+        img: 'img/menu/Telurdadarsuwir.jfif',
         steps: [
             'Campur semua bahan. Tambahkan bumbu, aduk.',
             'Panaskan minyak masukkan dadar telurnya.',
@@ -230,7 +230,7 @@ var recipes = [
         materials: [
             '1 buah pisang',
             '30 ml susu evaporasi',
-            '1/2 butir telur',
+            '1 butir telur',
             '1 sdt gula',
             'sejumput vanili',
         ],
@@ -259,7 +259,7 @@ var recipes = [
             },
         ],
         time: 60,
-        img: 'img/menu/4.jpg',
+        img: 'img/menu/pisangpanggangsusu.jfif',
         steps: [
             'Kupas pisang dan Potong tipis tipis pisang, tata di atas aluminium foil. Sisihkan.',
             'Membuat bahan cair: siapkan mangkok, masukkan telur dan gula pasir aduk rata sampai gula larut.',
@@ -291,7 +291,7 @@ var recipes = [
             'teflon',
         ],
         time: 25,
-        img: 'img/menu/5.jpg',
+        img: 'img/menu/pisanggoreng.jfif',
         steps: [
             'masukkan tepung terigu, tapioka, gula dan vanili dalam mangkuk, beri air secukupnya tidak terlalu encer atau kental aduk rata.',
             'kupas pisang, lalu belah memanjang, masukkan kedalam tepung aduk rata.',
@@ -341,7 +341,7 @@ var recipes = [
             },
         ],
         time: 60,
-        img: 'img/menu/6.jpg',
+        img: 'img/menu/bolupisang.jfif',
         steps: [
             'lumatkan pisang didalam mangkuk',
             'kocok telur, gula dan sp sampai putih berjejak (sekitar 8 menit) dengan kecepatan tinggi.',
@@ -369,7 +369,7 @@ var recipes = [
             '1/4 sdt bumbu racik ayam goreng',
             '20 ml santan',
             '1/4 batang serai, memarkan',
-            '1/2 lembar daun salam',
+            '1 lembar daun salam',
         ],
         tools: [
             'ricecooker',
@@ -397,7 +397,7 @@ var recipes = [
             },
         ],
         time: 60,
-        img: 'img/menu/3.jpg',
+        img: 'img/menu/nasikuning.jfif',
         steps: [
             'Cuci beras seperti biasa. Tirisikan.',
             'Masukkan semua bahan utama. Aduk rata. Masak di rice cooker seperti biasa.',
@@ -428,7 +428,7 @@ var recipes = [
             'blender',
         ],
         time: 15,
-        img: 'img/menu/4.jpg',
+        img: 'img/menu/smoothiepisang.jfif',
         steps: [
             'Siapkan pisang matang, dan cokelat bubuk',
             'Masukkan semuanya ke dalam blender. Tambahkan es batu dan air es. Air es tidak perlu banyak. Lalu blender sampai halus.',
@@ -489,7 +489,7 @@ var recipes = [
             ['panci', 'airfryer'],
         ],
         time: 35,
-        img: 'img/menu/1.jpg',
+        img: 'img/menu/tahufantasi.jfif',
         steps: [
             'Didihkan air dan rebus bihun selama 2 menit. Lalu angkat dan tiriskan.',
             'Peras tahu menggunakan kain bersih, agar kadar air dari tahu berkurang.',
@@ -544,7 +544,7 @@ var recipes = [
             },
         ],
         time: 15,
-        img: 'img/menu/2.jpg',
+        img: 'img/menu/tempekriuk.jfif',
         steps: [
             'Iris tipis tempe sesuai selera.',
             'Campur jadi satu bumbu balutan, aduk rata.',
@@ -561,14 +561,14 @@ var recipes = [
             '1 bungkus mie instan',
             '1 butir telur (opsional)',
             '350 ml air',
-            '1/2 bagian bumbu kemasan',
+            '1 bagian bumbu kemasan',
         ],
         tools: [
             'panci',
             'wajan',
         ],
         time: 5,
-        img: 'img/menu/3.jpg',
+        img: 'img/menu/mieinstan.jfif',
         steps: [
             'Buka bungkus mie',
             'Tuang bumbu mie ke piring',
@@ -600,7 +600,7 @@ var recipes = [
             'wajan',
         ],
         time: 12,
-        img: 'img/menu/3.jpg',
+        img: 'img/menu/miekuahrumahan.jfif',
         steps: [
             'Didihkan air di panci.',
             'Masukkan mie dan sayuran, lalu masak sesuai petunjuk kemasan.',
@@ -621,13 +621,13 @@ var recipes = [
             '1/4 siung bawang putih, cincang',
             '150 ml air',
             'sejumput garam dan merica',
-            '1/2 sdt minyak',
+            '1 sdt minyak',
         ],
         tools: [
             'ricecooker',
         ],
         time: 25,
-        img: 'img/menu/3.jpg',
+        img: 'img/menu/nasitelur.jfif',
         steps: [
             'Cuci bersih beras lalu rendam beras dengan air bersih (airnya secukupnya saja ya).',
             'Iris kecil kecil bawang putih.',
@@ -659,7 +659,7 @@ var recipes = [
             'panci',
         ],
         time: 25,
-        img: 'img/menu/2.jpg',
+        img: 'img/menu/supsayur.jfif',
         steps: [
             'Haluskan duo bawang sisihkan beri 1 sdt minyak goreng, Aduk sisihkan',
             'Siapkan panci berisi air sebanyak 3/4 panci,rebus beri tutup tunggu mendidih. Kemudian masukkan potongan wortel rebus sampai sedikit lunak. Kemudian masukkan potongan kentang, rebus juga, setelah keduanya benar-benar lunak masukkan duo bawang yg halus tadi aduk rata.',
@@ -703,7 +703,7 @@ var recipes = [
             },
         ],
         time: 5,
-        img: 'img/menu/5.jpg',
+        img: 'img/menu/rotipanggang.jfif',
         steps: [
             'Panaskan 1 sdm margarin.',
             'Panggang roti tawar di teflon,bolak-balik.',
@@ -731,7 +731,7 @@ var recipes = [
             'teflon',
         ],
         time: 45,
-        img: 'img/menu/6.jpg',
+        img: 'img/menu/Pancakes.jfif',
         steps: [
             'Siapkan wadah, masukkan 1 butir telur dan gula sesuai takaran.',
             'Kocok menggunakan sampai larut.',
@@ -765,7 +765,7 @@ var recipes = [
             'teflon',
         ],
         time: 20,
-        img: 'img/menu/3.jpg',
+        img: 'img/menu/nasitelur.jfif',
         steps: [
             'Siapkan nasi putih tambahkan telur aduk rata sisihkan.',
             'Panaskan minyak masukkan campuran nasi aduk sebentar.',
@@ -792,7 +792,7 @@ var recipes = [
             'teflon',
         ],
         time: 25,
-        img: 'img/menu/5.jpg',
+        img: 'img/menu/kentanggoreng.jfif',
         steps: [
             'Cuci dan potong kentang menjadi ukuran yang di inginkan.',
             'Rendam kentang di air dingin/es selama 1 jam lebih, airnya di beri garam.',
@@ -813,8 +813,8 @@ var recipes = [
         materials: [
             '1 cangkir campuran sayuran (wortel, kubis, kembang kol)',
             '1 siung bawang putih',
-            '1/2 bawang merah',
-            '1/2 batang daun bawang',
+            '1 bawang merah',
+            '1 batang daun bawang',
             '1 sdt saus tomat',
             '1 sdt tepung maizena',
             '1 sdm air untuk melarutkan maizena',
@@ -828,7 +828,7 @@ var recipes = [
             'panci',
         ],
         time: 30,
-        img: 'img/menu/1.jpg',
+        img: 'img/menu/capcay.jfif',
         steps: [
             'Cuci bersih semua sayuran, lalu potong sesuai selera.',
             'Iris tipis bawang putih, bawang merah, dan daun bawang. Panaskan minyak, tumis bawang hingga harum.',
@@ -863,7 +863,7 @@ var recipes = [
             'panci',
         ],
         time: 20,
-        img: 'img/menu/1.jpg',
+        img: 'img/menu/suptahu.jfif',
         steps: [
             'Potong tahu berbentuk dadu dan cincang bawang putih.',
             'Siapkan panci, beri air. Lalu tambahkan bawang putih, kecap , garam dan kaldu bubuk. Masak/rebus sampai mendidih.',
@@ -889,7 +889,7 @@ var recipes = [
             'teflon',
         ],
         time: 8,
-        img: 'img/menu/3.jpg',
+        img: 'img/menu/Telor ceplok kecap.jfif',
         steps: [
             'Panaskan minyak di wajan.',
             'Pecahkan telur dan masak sampai putihnya matang; balik jika suka.',
@@ -951,7 +951,7 @@ var recipes = [
             ['blender', 'teflon'],
         ],
         time: 30,
-        img: 'img/menu/3.jpg',
+        img: 'img/menu/telur dadar tahu pedas.png',
         steps: [
             'Cuci dan bersihkan telur dan tahu iris". Blend kasar bumbu.',
             'Masukkan ke dalam wadah tepung beras dan telur aduk.',
@@ -985,7 +985,7 @@ var recipes = [
             'panci',
         ],
         time: 45,
-        img: 'img/menu/2.jpg',
+        img: 'img/menu/sayur sop.jfif',
         steps: [
             'Potong dadu ayam dan kentang sesuai selera ukuran. Panaskan air atau kuah kaldu ayam di dalam panci.',
             'Setelah mulai hangat, masukkan potongan kentang terlebih dahulu karena kentang membutuhkan waktu paling lama untuk empuk.',
@@ -1013,7 +1013,7 @@ var recipes = [
             'teflon',
         ],
         time: 30,
-        img: 'img/menu/4.jpg',
+        img: 'img/menu/perkedel kentang.jfif',
         steps: [
             'Kupas kulit kentang, potong potong lalu cuci bersih.',
             'Goreng kentang di api sedang hingga matang.',
@@ -1069,7 +1069,7 @@ var recipes = [
             },
         ],
         time: 30,
-        img: 'img/menu/4.jpg',
+        img: 'img/menu/lengkuas.jfif',
         steps: [
             'Cuci bersih ayam, tusuk"Pakai garpu sisihkan. Blender bawang merah, sereh, lengkuas. Pakai air sedikit biar blender nya gampang gak seret. Lumuri ayam dengan bumbu yang sudah diblender.',
             'Tambahkan bumbu ayam kuning, garam, gula, bubuk bawang putih serta daun salam dan daun jeruk. Aduk" Sampai rata. Diamkan selama 30 menit. Agar bumbu meresap.',
@@ -1096,7 +1096,7 @@ var recipes = [
             'teflon',
         ],
         time: 12,
-        img: 'img/menu/3.jpg',
+        img: 'img/menu/omlet sayur.jfif',
         steps: [
             'Cuci dan cincang sayuran kecil-kecil.',
             'Kocok telur bersama sayur, garam, dan merica.',
@@ -1121,7 +1121,7 @@ var recipes = [
             'teflon',
         ],
         time: 15,
-        img: 'img/menu/1.jpg',
+        img: 'img/menu/tahu telur.jfif',
         steps: [
             'Hancurkan tahu kasar dan kocok bersama telur.',
             'Tambahkan garam serta merica, lalu aduk rata.',
@@ -1146,34 +1146,11 @@ var recipes = [
             'wajan',
         ],
         time: 10,
-        img: 'img/menu/5.jpg',
+        img: 'img/menu/roti telur.jfif',
         steps: [
             'Kocok telur dengan sedikit garam di piring lebar.',
             'Celupkan roti ke telur hingga kedua sisinya terlapisi.',
             'Masak dengan margarin di teflon sampai roti kecokelatan dan telur matang.',
-        ],
-    }),
-    makeRecipe({
-        name: 'Susu Pisang Blender',
-        kind: 'Minuman',
-        ingredients: [
-            'pisang',
-            'susu',
-        ],
-        materials: [
-            '1 buah pisang',
-            '150 ml susu',
-            'es batu atau madu sesuai selera',
-        ],
-        tools: [
-            'blender',
-        ],
-        time: 5,
-        img: 'img/menu/4.jpg',
-        steps: [
-            'Kupas pisang dan potong-potong.',
-            'Masukkan pisang, susu, dan es atau madu ke blender.',
-            'Blender hingga lembut dan tuang ke gelas.',
         ],
     }),
 ];
@@ -1247,6 +1224,26 @@ function renderRecipes() {
     document.querySelectorAll('[data-open-recipe]').forEach(function(button) {
         button.onclick = function() { openRecipeDetail(button.dataset.openRecipe); };
     });
+    updateRecipeSaveButtons();
+}
+
+function updateRecipeSaveButtons() {
+    document.querySelectorAll('#flowResults [data-save]').forEach(function(button) {
+        var saved = wishlist.some(function(item) { return item.name === button.dataset.save; });
+        button.classList.toggle('saved', saved);
+        button.innerHTML = '<i class="' + (saved ? 'fas' : 'far') + ' fa-heart"></i> ' +
+            (saved ? 'Tersimpan' : 'Simpan');
+        button.setAttribute('aria-pressed', String(saved));
+    });
+
+    var detailButton = document.getElementById('detailSave');
+    if (detailButton && detailButton.dataset.save) {
+        var detailSaved = wishlist.some(function(item) { return item.name === detailButton.dataset.save; });
+        detailButton.classList.toggle('saved', detailSaved);
+        detailButton.innerHTML = '<i class="' + (detailSaved ? 'fas' : 'far') + ' fa-heart"></i> ' +
+            (detailSaved ? 'Tersimpan di Buku Resep' : 'Simpan ke Buku Resep');
+        detailButton.setAttribute('aria-pressed', String(detailSaved));
+    }
 }
 
 function updateSelectedToolsText() {
@@ -1414,11 +1411,7 @@ function updateWishlist() {
             updateWishlist();
         });
     });
-    document.querySelectorAll('[data-save]').forEach(function(button) {
-        var saved = wishlist.some(function(item) { return item.name === button.dataset.save; });
-        button.classList.toggle('saved', saved);
-        button.innerHTML = '<i class="' + (saved ? 'fas' : 'far') + ' fa-heart"></i> ' + (saved ? 'Tersimpan' : 'Simpan');
-    });
+    updateRecipeSaveButtons();
 }
 
 function toggleWishlist(name) {

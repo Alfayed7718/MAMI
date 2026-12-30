@@ -1705,6 +1705,39 @@ footer {
   background: var(--dark);
   padding: 41px 0 0;
 }
+.footer-identity {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  max-width: 560px;
+}
+.footer-brand-icon {
+  display: grid;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  border-radius: 14px;
+  background: rgba(255,255,255,.08);
+  color: var(--primary);
+  font-size: 1.1rem;
+}
+.footer-identity .fnm {
+  font-size: 1.55rem;
+  line-height: 1.1;
+}
+.footer-tagline {
+  margin: 5px 0 2px;
+  color: #fff;
+  font: 600 .82rem Poppins,sans-serif;
+}
+.footer-description {
+  max-width: 430px;
+  margin: 0;
+  color: #aaa;
+  font-size: .78rem;
+  line-height: 1.65;
+}
 .fnm {
   font-family: "Playfair Display", serif;
   font-size: 1.9rem;
@@ -1806,7 +1839,7 @@ footer {
   margin-top: 46px;
 }
 .fbot p {
-  color: #555;
+  color: #aaa;
   font-size: 0.8rem;
   margin: 0;
 }
@@ -1814,7 +1847,7 @@ footer {
   color: var(--primary);
 }
 .fbot a {
-  color: #555;
+  color: #ddd;
   font-size: 0.8rem;
   margin-left: 18px;
 }
